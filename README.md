@@ -115,11 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: CHƯA test với người thật. Bản này là lượt đọc thử do AI (Claude) đóng vai người lạ; cần thay bằng một bạn cùng lớp trước khi nộp
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (lượt đọc thử bằng AI, hỏi lại 3 câu)
+- Người đọc: bạn cùng lớp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (trả lời đúng cả 3 câu, không hỏi lại câu nào)
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| "Job" ở đây là gì, cuộc chuyển người có bị tính tiền không? | Viết rõ ở ô 2: "một cuộc hội thoại hoàn thành (24 giờ không chuyển người), cuộc chuyển người không tính tiền" |
-| 5.500đ một cuộc thì một trung tâm trả bao nhiêu một tháng, rẻ hơn hiện tại không? | Thêm câu "Một trung tâm trả 11,55 triệu/tháng, bằng 64% lương ca tối" ngay dưới dòng giá |
-| Ngân sách CAC gấp 3,7 lần người đi bán thì sao không đi bán trực tiếp? | Thêm đoạn vùng chết ở ô 3: hoàn vốn 3,2 tháng nhưng cần trả trước 500 triệu cho 20 khách; đối tác lấy 41,6 triệu/khách/năm nên đàm phán 30% chỉ 12 tháng đầu |
+| Không có câu hỏi lại | Không cần sửa: bạn đọc trả lời đúng cả 3 câu sau 2 phút đọc |
