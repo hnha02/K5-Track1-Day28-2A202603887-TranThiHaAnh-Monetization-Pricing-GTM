@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Trần Thị Hà Anh
+- Mã học viên: 2A202603887
+- Lớp: AI20K K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm bằng Excel, file ngay-28/3-cost-price.xlsx)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả từ túi nhân sự (thay một phần 18 triệu/tháng lương 2 tư vấn viên ca tối), tính 5.500đ cho mỗi cuộc hội thoại trợ lý trả lời xong mà không chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, mỗi cuộc hoàn thành tốn 1.821đ (đã chia cho cuộc hoàn thành, đủ API, retry, hạ tầng, QA) nên biên lãi gộp 66,9%, và vẫn giữ 60% chừng nào containment còn trên 57,9% (eval hiện tại 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Partner-led qua EduManager, phần mềm 1.200 trung tâm mở mỗi sáng (biên sau chia 30% còn 52,7%), và họ tin vì trợ lý chỉ trả lời từ bảng dữ liệu trung tâm duyệt, chuyển người 30% ca khó, sai giá thì không tính tiền.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: CHƯA test với người thật. Bản này là lượt đọc thử do AI (Claude) đóng vai người lạ; cần thay bằng một bạn cùng lớp trước khi nộp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (lượt đọc thử bằng AI, hỏi lại 3 câu)
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| "Job" ở đây là gì, cuộc chuyển người có bị tính tiền không? | Viết rõ ở ô 2: "một cuộc hội thoại hoàn thành (24 giờ không chuyển người), cuộc chuyển người không tính tiền" |
+| 5.500đ một cuộc thì một trung tâm trả bao nhiêu một tháng, rẻ hơn hiện tại không? | Thêm câu "Một trung tâm trả 11,55 triệu/tháng, bằng 64% lương ca tối" ngay dưới dòng giá |
+| Ngân sách CAC gấp 3,7 lần người đi bán thì sao không đi bán trực tiếp? | Thêm đoạn vùng chết ở ô 3: hoàn vốn 3,2 tháng nhưng cần trả trước 500 triệu cho 20 khách; đối tác lấy 41,6 triệu/khách/năm nên đàm phán 30% chỉ 12 tháng đầu |
