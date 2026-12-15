@@ -13,7 +13,7 @@
 - Chi phí mỗi job: 1.821đ · Sàn: 5.462đ · Trần: 6.000đ/cuộc (70% lương ca tối) · Giá bán: 5.500đ/cuộc · Biên lãi gộp: 66,9%
 - Ngưỡng sống còn: containment ≥ 57,9% · Eval hiện tại: 70%
 
-Một trung tâm trả 11,55 triệu/tháng, bằng 64% lương ca tối. Chi phí chia cho 2.100 cuộc hoàn thành, không phải 3.000 cuộc thử.
+Một trung tâm trả 11,55 triệu/tháng (64% lương ca tối).
 
 ## 3 · Gặp khách ở đâu
 
@@ -21,10 +21,10 @@ Một trung tâm trả 11,55 triệu/tháng, bằng 64% lương ca tối. Chi ph
 - Kênh 90 ngày: Partner-led qua EduManager (1.200 trung tâm, chia 30%, biên còn 52,7%) · Ngân sách CAC: 92,7 triệu · Chi phí thật: 25 triệu · Gấp: 3,7 lần
 - Tháng 1: 5 trung tâm, founder làm tận tay · Tháng 2–3: 30 trung tâm trả tiền, dừng nếu containment tuần < 60% · Tháng 4+: mở rộng khi ≥ 80% còn dùng sau 60 ngày
 
-444 USD/tháng là vùng chết: đi bán cần trả trước 500 triệu cho 20 khách; đàm phán đối tác chỉ lấy 30% trong 12 tháng đầu.
+444 USD/tháng là vùng chết; đi bán cần trả trước 500 triệu cho 20 khách.
 
 ## 4 · Vì sao họ tin
 
 - Bịa? Chỉ trả lời từ dữ liệu trung tâm duyệt, ngoài đó thì chuyển người; sai giá không tính tiền · Dữ liệu? Không dùng huấn luyện, tách riêng từng trung tâm · Nếu ngừng hoạt động? Lịch học thử nằm trong EduManager, log xuất CSV
 - Bằng chứng đã có: eval 70%, file kinh tế đơn vị, mẫu báo cáo tháng · Còn thiếu (deadline): bảng rủi ro 31/12/2026, luật dừng 10/01/2027, dashboard 15/01/2027
-- Báo cáo tháng cho người giữ tiền: 1.350 tin nhắn ngoài giờ được trả lời, 180 lịch học thử, 11,55 triệu so với 18 triệu lương, 900 cuộc chuyển người
+- Báo cáo tháng cho người giữ tiền: 1.350 tin nhắn ngoài giờ, 180 lịch học thử, 11,55 so với 18 triệu lương, 900 cuộc chuyển người
