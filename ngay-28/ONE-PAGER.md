@@ -19,7 +19,7 @@ Một trung tâm trả 11,55 triệu/tháng (64% lương ca tối).
 
 - Pain moment: 8h sáng thứ Hai, giám đốc mở EduManager, thấy tin nhắn Zalo cuối tuần chưa ai trả lời → Điểm nhúng: Zalo OA của trung tâm, bật từ mục tích hợp của EduManager
 - Kênh 90 ngày: Partner-led qua EduManager (1.200 trung tâm, chia 30%, biên còn 52,7%) · Ngân sách CAC: 92,7 triệu · Chi phí thật: 25 triệu · Gấp: 3,7 lần
-- Tháng 1: 5 trung tâm, founder làm tận tay · Tháng 2–3: 30 trung tâm trả tiền, dừng nếu containment tuần < 60% · Tháng 4+: mở rộng khi ≥ 80% còn dùng sau 60 ngày
+- Tháng 1: 5 trung tâm, founder làm tận tay · Tháng 2–3: 30 trung tâm trả tiền, dừng mở thêm nếu containment tuần < 60% · Tháng 4+: mở rộng khi ≥ 80% còn dùng sau 60 ngày
 
 444 USD/tháng là vùng chết; đi bán cần trả trước 500 triệu cho 20 khách.
 

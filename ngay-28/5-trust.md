@@ -10,7 +10,7 @@ Có thể sai, nên trợ lý bị khóa trong ba lớp. Một: trợ lý chỉ 
 
 ### 2. Dữ liệu có bị dùng để huấn luyện mô hình không?
 
-Dữ liệu ở đây là tin nhắn Zalo/fanpage, tên và số điện thoại phụ huynh, độ tuổi và trình độ học viên. Không dùng để huấn luyện mô hình: chúng tôi gọi mô hình qua API thương mại với điều khoản nhà cung cấp không dùng dữ liệu API để huấn luyện, và hợp đồng với trung tâm ghi rõ điều này. Dữ liệu của trung tâm nào chỉ dùng cho trung tâm đó, không trộn giữa các trung tâm. Log hội thoại giữ 12 tháng để QA và đối soát hóa đơn, số điện thoại được che khi QA đọc lại. Thành thật: văn bản xử lý dữ liệu cá nhân theo Nghị định 13/2023 chưa có, deadline ở bảng dưới.
+Dữ liệu ở đây là tin nhắn Zalo/fanpage, tên và số điện thoại phụ huynh, độ tuổi và trình độ học viên. Không dùng để huấn luyện mô hình: chúng tôi gọi mô hình qua API thương mại với điều khoản nhà cung cấp không dùng dữ liệu API để huấn luyện, và hợp đồng với trung tâm ghi rõ điều này. Dữ liệu của trung tâm nào chỉ dùng cho trung tâm đó, không trộn giữa các trung tâm. Log hội thoại giữ 12 tháng để QA và đối soát hóa đơn, số điện thoại được che khi QA đọc lại. Thành thật: văn bản xử lý dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025 (hiệu lực từ 01/01/2026) chưa có, deadline ở bảng dưới.
 
 ### 3. Công ty bạn ngừng hoạt động thì dữ liệu ở đâu, lấy lại thế nào?
 
@@ -27,7 +27,7 @@ Lịch học thử và thông tin phụ huynh đã được ghi thẳng vào Edu
 | Operating dashboard | Bạn có biết mình đang tốt hay xấu không | Day 27 | Chưa có | Hà Anh dựng dashboard theo từng trung tâm: containment tuần, số cuộc hoàn thành, lịch học thử, lỗi QA, biên lãi gộp. Deadline 15/01/2027 (trước khi chạy 5 trung tâm tháng 1) |
 | Báo cáo cho người giữ tiền | Họ thấy giá trị bằng ngôn ngữ của họ | Hôm nay | Đã có | Phác thảo báo cáo tháng 4 con số ở bảng dưới; bản đầu tiên gửi giám đốc 5 trung tâm thử cuối tháng 1 |
 
-Văn bản xử lý dữ liệu cá nhân (Nghị định 13/2023) cho câu hỏi 2: Hà Anh soạn, deadline 15/01/2027.
+Văn bản xử lý dữ liệu cá nhân (Luật Bảo vệ dữ liệu cá nhân 2025 (hiệu lực từ 01/01/2026)) cho câu hỏi 2: Hà Anh soạn, deadline 15/01/2027.
 
 ## Báo cáo tháng gửi người giữ tiền
 
